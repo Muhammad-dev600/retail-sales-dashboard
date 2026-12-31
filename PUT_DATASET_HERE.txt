@@ -1,0 +1,1 @@
+Run `python download_data.py` to download SampleSuperstore.csv into this folder.
